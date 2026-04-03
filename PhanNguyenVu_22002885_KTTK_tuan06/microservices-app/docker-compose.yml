@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+
+  api-gateway:
+    build: ./api-gateway
+    ports:
+      - "3000:3000"
+
+  product-service:
+    build: ./product-service
+
+  customer-service:
+    build: ./customer-service
+
+  order-service:
+    build: ./order-service
+
+  product-db:
+    image: mongo
+
+  customer-db:
+    image: mongo
+
+  order-db:
+    image: mongo
+
+  rabbitmq:
+    image: rabbitmq
