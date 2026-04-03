@@ -1,0 +1,106 @@
+# =========================
+
+# Node.js
+
+# =========================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs
+
+logs/
+*.log
+
+# Runtime data
+
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+
+coverage/
+
+# Build output
+
+dist/
+build/
+
+# Environment variables
+
+.env
+.env.*
+!.env.example
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+
+# Docker
+
+# =========================
+
+docker-compose.override.yml
+*.tar
+
+# =========================
+
+# MongoDB
+
+# =========================
+
+data/
+dump/
+
+# =========================
+
+# Temporary files
+
+# =========================
+
+tmp/
+temp/
+
+# =========================
+
+# Optional: logs & uploads
+
+# =========================
+
+uploads/
+*.csv
+*.xlsx
+*.json
+
+# =========================
+
+# Test files
+
+# =========================
+
+test-results/
+jest-cache/
+
+# =========================
+
+# Misc
+
+# =========================
+
+*.bak
+*.old
